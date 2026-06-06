@@ -47,3 +47,9 @@ roborock home
 | 18 | Schlafzimmer |
 | 19 | Badezimmer |
 | 21 | Wohnzimmer |
+
+---
+
+## Hinweis zur KI-Unterstützung
+
+Bei der Entwicklung dieses Projekts wurden teilweise oder vollständig KI-gestützte Tools und Technologien eingesetzt.
