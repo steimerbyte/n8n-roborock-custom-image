@@ -53,3 +53,9 @@ roborock home
 ## Hinweis zur KI-Unterstützung
 
 Bei der Entwicklung dieses Projekts wurden teilweise oder vollständig KI-gestützte Tools und Technologien eingesetzt.
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 steimerbyte · SPDX: `LicenseRef-MITNC-1.0`
+
+Source-available, not OSI open source. MIT-style terms for everyone except Anthropic, PBC and its affiliates.
